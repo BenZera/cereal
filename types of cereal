@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>My Favorite Cereals</title>
+  </head>
+  <body>
+    <h1>Cereals I Like</h1>
+    <p>Here are some types of cereal:</p>
+    <ul>
+      <li>Frosted Flakes</li>
+      <li>Cheerios</li>
+      <li>Cocoa Puffs</li>
+      <li>Fruit Loops</li>
+      <li>Raisin Bran</li>
+    </ul>
+    <footer>
+      <p>Made with HTML</p>
+    </footer>
+  </body>
+</html>
